@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="rNpa2RlGM5TuG7BJj00L-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=#FFFFFF;" value="" vertex="1">
+        <mxCell id="rNpa2RlGM5TuG7BJj00L-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=#000000;fillColor=#FFFFFF;" value="" vertex="1">
           <mxGeometry height="910" width="1396" x="62" y="25" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-16" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
