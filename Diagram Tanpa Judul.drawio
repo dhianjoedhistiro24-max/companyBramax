@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Halaman-1" id="qekHL_0dEnbkf3C3BPpF">
+    <mxGraphModel dx="1241" dy="692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Prw6hdelkisJaSpqNtyu-2" edge="1" parent="1" source="Prw6hdelkisJaSpqNtyu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;strokeColor=#000000;" target="Prw6hdelkisJaSpqNtyu-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b&gt;Rafif Adziabi, MM&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Chief Executive Office&lt;/font&gt;r&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="350" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="_6l8GAN2pBGOF5sd5rrm-8" edge="1" parent="1" source="Prw6hdelkisJaSpqNtyu-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" x="0.7273" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="500" />
+            </Array>
+            <mxPoint x="440" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6l8GAN2pBGOF5sd5rrm-9" edge="1" parent="1" source="Prw6hdelkisJaSpqNtyu-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Prw6hdelkisJaSpqNtyu-32">
+          <mxGeometry relative="1" x="0.6" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="490" />
+              <mxPoint x="625" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b&gt;Salsabila Mutiara&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Project Manager&lt;/font&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="350" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Zain Ahmad&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Tim Fullstack Developer&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="280" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Alvin Bintang&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;Tim Fullstack Developer&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="480" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Anang Bima&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;Tim Fullstack Developer&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="280" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;b&gt;Salsabila Mutiara&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;Tim Fullstack Developer&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="470" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="Prw6hdelkisJaSpqNtyu-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;" value="&lt;b&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Naufal Aldora&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;div&gt;&lt;font face=&quot;Garamond&quot;&gt;Graphic Designer&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="590" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="_6l8GAN2pBGOF5sd5rrm-3" edge="1" parent="1" source="Prw6hdelkisJaSpqNtyu-18" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=wire;dashed=1;" target="Prw6hdelkisJaSpqNtyu-20" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.55" as="geometry">
+            <Array as="points" />
+            <mxPoint x="383.6" y="565.8" as="sourcePoint" />
+            <mxPoint x="500.0000000000001" y="564.1999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6l8GAN2pBGOF5sd5rrm-6" edge="1" parent="1" source="Prw6hdelkisJaSpqNtyu-27" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shape=wire;dashed=1;startArrow=none;startFill=0;endFill=0;" target="Prw6hdelkisJaSpqNtyu-29" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.46" as="geometry">
+            <Array as="points" />
+            <mxPoint x="380" y="645.4000000000001" as="sourcePoint" />
+            <mxPoint x="500.0000000000001" y="644.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_6l8GAN2pBGOF5sd5rrm-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="644" as="sourcePoint" />
+            <mxPoint x="440" y="564" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
