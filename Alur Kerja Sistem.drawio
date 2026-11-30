@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Halaman-1" id="_rUov93C3mMr-04cV65l">
-    <mxGraphModel dx="3121" dy="1739" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1776" dy="990" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -153,6 +153,20 @@
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
           <mxGeometry height="30" width="60" x="690" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="lqFtRSuODniOhTLtX0MB-30" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.992;entryY=0.414;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lkLetOzkr41WvRQrcYIL-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1530" y="715" />
+              <mxPoint x="1530" y="484.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lqFtRSuODniOhTLtX0MB-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry height="30" width="60" x="1480" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="lqFtRSuODniOhTLtX0MB-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry height="30" width="60" x="1390" y="780" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
