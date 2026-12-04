@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Halaman-1" id="_rUov93C3mMr-04cV65l">
-    <mxGraphModel dx="1776" dy="990" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2575" dy="1435" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -41,34 +41,36 @@
         <mxCell id="lqFtRSuODniOhTLtX0MB-13" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lkLetOzkr41WvRQrcYIL-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Dashboard Admin" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=31;" value="Dashboard Admin" vertex="1">
           <mxGeometry height="60" width="120" x="385" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Login&lt;/font&gt;" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=28;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Login&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="385" y="210" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-37" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="lkLetOzkr41WvRQrcYIL-21">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-18" parent="1" style="whiteSpace=wrap;html=1;" value="Pilih Modu" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-18" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=28;" value="Pilih Menu." vertex="1">
           <mxGeometry height="60" width="120" x="385" y="540" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-25" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="lkLetOzkr41WvRQrcYIL-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-21" parent="1" style="whiteSpace=wrap;html=1;" value="Kelola Data" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-21" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=31;" value="Kelola Data" vertex="1">
           <mxGeometry height="60" width="120" x="385" y="630" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-28" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="lkLetOzkr41WvRQrcYIL-27" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-26" parent="1" style="whiteSpace=wrap;html=1;" value="Simpan" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-26" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=24;" value="Simpan" vertex="1">
           <mxGeometry height="60" width="120" x="385" y="730" as="geometry" />
         </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-15" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lqFtRSuODniOhTLtX0MB-14" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-4" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zeUvKy3sY1A4se8xCVtI-3" value="">
+          <mxGeometry relative="1" x="0.0133" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-27" parent="1" style="whiteSpace=wrap;html=1;" value="Data Terubah" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-27" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=26;" value="Memperbarui Data." vertex="1">
           <mxGeometry height="60" width="120" x="385" y="820" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-33" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lkLetOzkr41WvRQrcYIL-34">
@@ -76,11 +78,11 @@
             <mxPoint x="936" y="950" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=0;" value="Logout" vertex="1">
-          <mxGeometry height="60" width="120" x="750" y="920" as="geometry" />
+        <mxCell id="lkLetOzkr41WvRQrcYIL-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=23;strokeWidth=1;gradientColor=none;" value="Logout" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="911.25" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Selesai" vertex="1">
-          <mxGeometry height="60" width="120" x="918.5" y="920" as="geometry" />
+          <mxGeometry height="60" width="120" x="930" y="911.25" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 26px;&quot;&gt;Alur Kerja Pengunjung&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="310" x="1241" y="70" as="geometry" />
@@ -94,25 +96,28 @@
         <mxCell id="lkLetOzkr41WvRQrcYIL-45" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="lkLetOzkr41WvRQrcYIL-44" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-43" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Buak Webset&lt;/font&gt;" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-43" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=30;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Buka Webset&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1335" y="230" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-47" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="lkLetOzkr41WvRQrcYIL-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-44" parent="1" style="whiteSpace=wrap;html=1;" value="Dashboard/Home" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-44" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=28;" value="Halaman Utama" vertex="1">
           <mxGeometry height="60" width="120" x="1336" y="350" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-48" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="lkLetOzkr41WvRQrcYIL-49">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-46" parent="1" style="whiteSpace=wrap;html=1;" value="Pilih Konten" vertex="1">
+        <mxCell id="lkLetOzkr41WvRQrcYIL-46" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=29;" value="Pilih Konten" vertex="1">
           <mxGeometry height="60" width="120" x="1335" y="460" as="geometry" />
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-28" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lqFtRSuODniOhTLtX0MB-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lkLetOzkr41WvRQrcYIL-49" parent="1" style="whiteSpace=wrap;html=1;" value="Lihat Informasi" vertex="1">
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-8" edge="1" parent="1" source="lkLetOzkr41WvRQrcYIL-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=wire;dashed=1;endArrow=none;endFill=0;" target="zeUvKy3sY1A4se8xCVtI-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lkLetOzkr41WvRQrcYIL-49" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=28;" value="Lihat Informasi" vertex="1">
           <mxGeometry height="60" width="120" x="1336" y="570" as="geometry" />
         </mxCell>
         <mxCell id="lkLetOzkr41WvRQrcYIL-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Selesai" vertex="1">
@@ -127,17 +132,16 @@
         <mxCell id="lqFtRSuODniOhTLtX0MB-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
           <mxGeometry height="30" width="60" x="580" y="280" as="geometry" />
         </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-17" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lqFtRSuODniOhTLtX0MB-16" value="">
+        <mxCell id="lqFtRSuODniOhTLtX0MB-17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;shadow=0;curved=0;" target="lqFtRSuODniOhTLtX0MB-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="444.5" y="1000" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lqFtRSuODniOhTLtX0MB-20" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;shadow=0;curved=0;" target="lqFtRSuODniOhTLtX0MB-19" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-14" parent="1" style="whiteSpace=wrap;html=1;" value="Berhasil Menyimoan Perubhan Data" vertex="1">
-          <mxGeometry height="60" width="120" x="385" y="920" as="geometry" />
-        </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-20" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lqFtRSuODniOhTLtX0MB-19" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-16" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;br&gt;sistem menampilkan konfirmasi bahwa data berhasil disimpan" vertex="1">
-          <mxGeometry height="70" width="140" x="375" y="1020" as="geometry" />
+        <mxCell id="lqFtRSuODniOhTLtX0MB-16" parent="1" style="whiteSpace=wrap;html=1;shadow=0;rounded=1;curved=0;arcSize=30;roundedPerimeter=1;" value="&lt;br&gt;sistem menampilkan konfirmasi bahwa data berhasil disimpan" vertex="1">
+          <mxGeometry height="70" width="140" x="375" y="1130" as="geometry" />
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-21" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="lkLetOzkr41WvRQrcYIL-18">
           <mxGeometry relative="1" x="0.0029" as="geometry" />
@@ -145,28 +149,53 @@
         <mxCell id="lqFtRSuODniOhTLtX0MB-23" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lkLetOzkr41WvRQrcYIL-32" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-19" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Apakah Super Admin ingin mengelola konten lainnya&amp;nbsp;&amp;nbsp;" vertex="1">
-          <mxGeometry height="110" width="120" x="570" y="895" as="geometry" />
+        <mxCell id="lqFtRSuODniOhTLtX0MB-19" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Apakah Super Admin ingin mengelola konten lainnya&lt;div&gt;ya/tidak&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="137.5" width="140" x="540" y="872.5" as="geometry" />
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ya" vertex="1">
-          <mxGeometry height="30" width="60" x="720" y="700" as="geometry" />
+          <mxGeometry height="30" width="60" x="640" y="730" as="geometry" />
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
           <mxGeometry height="30" width="60" x="690" y="915" as="geometry" />
         </mxCell>
-        <mxCell id="lqFtRSuODniOhTLtX0MB-30" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.992;entryY=0.414;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lkLetOzkr41WvRQrcYIL-46">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="lqFtRSuODniOhTLtX0MB-30" edge="1" parent="1" source="lqFtRSuODniOhTLtX0MB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lkLetOzkr41WvRQrcYIL-46">
+          <mxGeometry relative="1" x="0.2827" as="geometry">
             <Array as="points">
-              <mxPoint x="1530" y="715" />
-              <mxPoint x="1530" y="484.8" />
+              <mxPoint x="1290" y="715" />
+              <mxPoint x="1290" y="490.02" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ya" vertex="1">
-          <mxGeometry height="30" width="60" x="1480" y="585" as="geometry" />
+          <mxGeometry height="30" width="60" x="1230" y="570" as="geometry" />
         </mxCell>
         <mxCell id="lqFtRSuODniOhTLtX0MB-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
           <mxGeometry height="30" width="60" x="1390" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-10" edge="1" parent="1" source="zeUvKy3sY1A4se8xCVtI-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zeUvKy3sY1A4se8xCVtI-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Data Berhasil Disimpan&lt;br&gt;&lt;div&gt;ya/tidak&lt;/div&gt;" vertex="1">
+          <mxGeometry height="137.5" width="140" x="375" y="933" as="geometry" />
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry height="30" width="60" x="300" y="971.25" as="geometry" />
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-7" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;arcSize=18;" value="&lt;ul&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;informasi perusahaan.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;layanan dan solusi.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;portofolio.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;berita.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;layanan khusus.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;Mengunduh dokumen.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;Mengirim pesan melalui formulir kontak.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="195" width="260" x="1540" y="502.5" as="geometry" />
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-11" edge="1" parent="1" source="zeUvKy3sY1A4se8xCVtI-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lkLetOzkr41WvRQrcYIL-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zeUvKy3sY1A4se8xCVtI-9" parent="1" style="whiteSpace=wrap;html=1;rounded=1;glass=0;roundedPerimeter=1;arcSize=27;" value="Menampilkan Pesan Kesalahan" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="971.25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
